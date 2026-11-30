@@ -1,11 +1,3 @@
-"""
-Step 1: clean the raw Kaggle dataset and turn 515K reviews into one text
-"profile" per hotel (~1.5K hotels). These profiles are what the RAG
-system searches over.
-
-Dataset: "515K Hotel Reviews Data in Europe" (Kaggle, jiashenliu)
-Usage:   python prepare_data.py --input data/Hotel_Reviews.csv
-"""
 import argparse
 import ast
 import json

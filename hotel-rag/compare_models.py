@@ -1,15 +1,3 @@
-"""
-Step 4: compare models on the same test queries with the same retrieved context.
-
-Metrics per model:
-  - grounded %      : answers that recommend ONLY hotels from the context
-  - valid JSON %    : answers that followed the output format
-  - avg latency (s)
-  - avg tokens in/out
-
-  python compare_models.py --models openai:gpt-4o-mini groq:llama-3.1-8b-instant
-Results -> results/comparison.md and results/answers.json
-"""
 import argparse
 import json
 from pathlib import Path

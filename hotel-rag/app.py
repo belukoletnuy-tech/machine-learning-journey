@@ -1,12 +1,3 @@
-"""
-Interactive hotel assistant in the terminal.
-
-  python app.py                          # OpenAI, semantic search
-  python app.py --provider gemini        # Gemini
-  python app.py --provider groq          # LLaMA via Groq
-  python app.py --backend tfidf          # keyword search instead of embeddings
-  python app.py --retrieval-only         # no LLM, just show what search finds
-"""
 import argparse
 
 from retriever import HotelRetriever

@@ -1,11 +1,3 @@
-"""
-Step 2: the "R" in RAG. Turn every hotel profile into a vector (embedding)
-and find the hotels whose profiles are closest in meaning to the user's query.
-
-Two backends:
-  - "embeddings": sentence-transformers model (semantic search, default)
-  - "tfidf":      classic keyword search (no model download, good baseline)
-"""
 import json
 from pathlib import Path
 

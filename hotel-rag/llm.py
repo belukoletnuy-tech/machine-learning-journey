@@ -1,10 +1,3 @@
-"""
-Step 3: the "G" in RAG. Give the LLM only the retrieved hotel profiles and
-ask it to recommend from them, returning structured JSON.
-
-OpenAI, Gemini and Groq (LLaMA models) all expose an OpenAI-compatible API,
-so one client works for all of them - only base_url, key and model change.
-"""
 import json
 import os
 import re
